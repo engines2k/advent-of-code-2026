@@ -1,4 +1,4 @@
-with open("1a.in", "r") as inf:
+with open("1.in", "r") as inf:
     count = {}
     ids = inf.readlines()
     for id in ids:
